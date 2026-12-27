@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Casa Verde Tech — o apartamento que estou montando, peça por peça</title>
+<meta name="description" content="Uma revista pessoal sobre decorar, reformar e automatizar um apartamento: luz, cozinha, organização e tecnologia discreta, com os produtos que eu compraria.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--papel:#F0EEE9;--tinta:#22271F;--verde:#23483F;--ambar:#C98F2D;--linha:#D8CFBB;--suave:#6B6A5E}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--papel);color:var(--tinta);font-family:Archivo,system-ui,sans-serif;line-height:1.65}
+.wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+.topo{border-bottom:1px solid var(--tinta);padding:14px 0;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.masthead{text-align:center;padding:34px 0 10px}
+.masthead h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(44px,8vw,84px);line-height:.95;letter-spacing:-.01em}
+.masthead h1 em{font-style:italic;font-weight:400;color:var(--verde)}
+.masthead p{margin-top:12px;color:var(--suave);font-size:15px}
+nav{border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);margin-top:26px;padding:12px 0;display:flex;gap:28px;justify-content:center;flex-wrap:wrap;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+nav a{color:var(--tinta);text-decoration:none}
+nav a:hover{color:var(--ambar)}
+.capa{margin:36px 0 8px}
+.capa img{width:100%;height:min(62vh,560px);object-fit:cover;display:block}
+.legenda{font-size:13px;color:var(--suave);padding:10px 2px;border-bottom:1px solid var(--linha);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.manchete{display:grid;grid-template-columns:1.2fr .8fr;gap:44px;padding:42px 0 10px}
+.manchete h2{font-family:Fraunces,Georgia,serif;font-size:clamp(30px,4.4vw,46px);line-height:1.12;font-weight:600}
+.manchete h2 em{font-style:italic;font-weight:400;color:var(--verde)}
+.manchete .texto p{margin-bottom:14px;font-size:16.5px}
+.manchete .texto p:first-child::first-letter{font-family:Fraunces,serif;font-size:52px;float:left;line-height:.85;padding:4px 10px 0 0;color:var(--verde)}
+.aviso{font-family:"IBM Plex Mono",monospace;font-size:12px;border:1px solid var(--linha);padding:14px 16px;margin:26px 0;background:#FFFFFF}
+.secao{padding:44px 0 6px}
+.secao-cab{display:flex;align-items:baseline;gap:18px;border-bottom:2px solid var(--tinta);padding-bottom:10px;margin-bottom:8px}
+.secao-cab .num{font-family:"IBM Plex Mono",monospace;color:var(--ambar);font-size:13px}
+.secao-cab h3{font-family:Fraunces,Georgia,serif;font-size:30px;font-weight:600}
+.secao-cab span{margin-left:auto;color:var(--suave);font-size:13px;text-align:right}
+.item{display:grid;grid-template-columns:300px 1fr;gap:34px;padding:30px 0;border-bottom:1px solid var(--linha);align-items:start}
+.item img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.item .kicker{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ambar);margin-bottom:8px}
+.item h4{font-family:Fraunces,Georgia,serif;font-size:26px;line-height:1.2;font-weight:600;margin-bottom:10px}
+.item p{margin-bottom:10px;max-width:560px}
+.ficha{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--suave);border-top:1px dotted var(--linha);padding-top:10px;margin:14px 0;max-width:560px}
+.ficha b{color:var(--tinta);font-weight:500}
+.link{display:inline-block;color:var(--verde);font-weight:600;text-decoration:none;border-bottom:2px solid var(--ambar);padding-bottom:2px}
+.link:hover{color:var(--ambar)}
+.citacao{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:clamp(22px,3.4vw,32px);line-height:1.35;text-align:center;padding:52px 8%;color:var(--verde)}
+footer{border-top:2px solid var(--tinta);margin-top:50px;padding:26px 0 44px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--suave)}
+footer strong{color:var(--tinta);font-family:Fraunces,serif;font-size:18px}
+.sobre{display:grid;grid-template-columns:200px 1fr;gap:34px;align-items:center;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);padding:34px 0;margin-top:36px}
+.sobre img{width:200px;height:240px;object-fit:cover;display:block}
+.sobre .kicker{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ambar);margin-bottom:8px}
+.sobre h3{font-family:Fraunces,Georgia,serif;font-size:28px;font-weight:600;margin-bottom:10px}
+.sobre h3 em{font-style:italic;font-weight:400;color:var(--verde)}
+.sobre p{margin-bottom:10px;max-width:620px}
+@media(max-width:640px){.sobre{grid-template-columns:1fr}.sobre img{width:160px;height:190px}}
+@media(max-width:760px){.manchete{grid-template-columns:1fr}.item{grid-template-columns:1fr}.item img{aspect-ratio:16/10}.secao-cab span{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="topo"><span>Curitiba · apartamento em reforma</span><span>Edição de dezembro de 2026</span><span>Curadoria pessoal</span></div>
+
+<header class="masthead">
+<h1>Casa Verde <em>Tech</em></h1>
+<p>Decorar, reformar e automatizar um apartamento — peça por peça, sem pressa e sem gadget inútil.</p>
+<nav><a href="#luz">Luz</a><a href="#cozinha">Cozinha</a><a href="#organizacao">Organização</a><a href="#porta">Porta &amp; obra</a><a href="#criterio">Meu critério</a></nav>
+</header>
+
+<figure class="capa">
+<img src="img/led.jpg" alt="Sala no fim do dia com luz baixa atrás do móvel e plantas">
+<figcaption class="legenda"><span>A luz baixa do fim do dia: é esse clima que eu quero para a sala do apartamento.</span><span>Da matéria de iluminação, abaixo</span></figcaption>
+</figure>
+
+<section class="manchete">
+<h2>O apartamento novo não precisa de <em>mais coisas</em>. Precisa das coisas certas.</h2>
+<div class="texto">
+<p>Estou montando meu apartamento e criei esta página para guardar, num lugar só, os produtos que eu realmente compraria para ele. Nada de lista infinita de achadinhos: cada item aqui resolve um problema concreto da minha rotina e passou pelo mesmo filtro.</p>
+<p>Sou engenheiro e trabalho com construção sustentável, então tenho um vício saudável: antes de olhar o preço, eu confiro medida, voltagem, compatibilidade e quem está vendendo. Se a limitação do produto não dá para explicar com clareza, ele não entra.</p>
+</div>
+</section>
+
+
+<section class="sobre" id="sobre">
+<img src="img/luis.jpg" alt="Luis, autor da Casa Verde Tech">
+<div>
+<p class="kicker">Quem escreve</p>
+<h3>Prazer, eu sou o <em>Luis</em></h3>
+<p>Sou engenheiro civil, trabalho com construção sustentável e projetos hidrossanitários, e estou decorando e reformando meu apartamento novo em Curitiba. A Casa Verde Tech nasceu da minha própria lista de compras: tudo o que aparece aqui é produto que eu compraria para a minha casa, depois de conferir medida, compatibilidade, loja e avaliação.</p>
+<p>Não sou loja e não vendo nada diretamente. Quando você compra pelos links daqui, posso receber uma comissão do Mercado Livre — é assim que a página se mantém. Em troca, meu compromisso é simples: se eu não colocaria na minha casa, não indico para a sua.</p>
+</div>
+</section>
+
+<p class="aviso">PUBLICIDADE — Os links “ver na minha lista” são de afiliado do Mercado Livre. Se você comprar por eles, posso receber comissão, sem custo extra para você. Preço e estoque mudam; confira na loja.</p>
+
+<section class="secao" id="luz">
+<div class="secao-cab"><span class="num">01</span><h3>Luz que muda o clima</h3><span>para a sala virar cinema,<br>conversa e descanso</span></div>
+
+<article class="item">
+<img src="img/led.jpg" alt="Fita de LED acesa atrás do móvel da sala, com luz quente">
+<div>
+<p class="kicker">Iluminação inteligente</p>
+<h4>A luz de filme que eu quero na sala</h4>
+<p>Uma luz só não resolve uma sala. Eu quero camadas: a geral para limpar e procurar coisa, a média para conversar e uma baixa, atrás da TV ou da prateleira, para o fim do dia. É essa última que faz metade do clima da casa, e a fita inteligente resolve sem trocar luminária nem fazer obra.</p>
+<p class="ficha"><b>Ficha:</b> fita LED Intelbras EFLS 6050, 5 m · RGB + branco quente a frio · controle por aplicativo e voz<br><b>Confira antes:</b> uso interno e seco; meça o comprimento do móvel.</p>
+<a class="link" href="https://www.mercadolivre.com.br/social/luisfelipemoritz/lists/951e8bc6-3f03-4b67-a3e2-1c5b95788407" rel="nofollow sponsored noopener" target="_blank">Ver na minha lista →</a>
+</div>
+</article>
+</section>
+
+<section class="secao" id="cozinha">
+<div class="secao-cab"><span class="num">02</span><h3>Cozinha pequena, vida real</h3><span>receber gente sem<br>brigar com a bancada</span></div>
+
+<article class="item">
+<img src="img/lixeira.jpg" alt="Lixeira com sensor ao lado da bancada da cozinha">
+<div>
+<p class="kicker">Praticidade diária</p>
+<h4>Lixeira com sensor: eu compraria?</h4>
+<p>Compraria, e pelo motivo mais simples: mão suja de comida não deveria encostar em tampa. Em cozinha pequena, esse gesto se repete dezenas de vezes por semana. Não é o item mais bonito da casa, é o que some do caminho.</p>
+<p class="ficha"><b>Ficha:</b> lixeira Vittak 12 L com sensor de abertura<br><b>Confira antes:</b> usa 2 pilhas AA inclusas, não é recarregável; meça o vão.</p>
+<a class="link" href="https://www.mercadolivre.com.br/social/luisfelipemoritz/lists/4e54d525-2aae-4268-adb2-7e6735006086" rel="nofollow sponsored noopener" target="_blank">Ver na minha lista →</a>
+</div>
+</article>
+
+<article class="item">
+<img src="img/potes.jpg" alt="Potes retangulares organizados na geladeira">
+<div>
+<p class="kicker">Geladeira legível</p>
+<h4>Sobrou comida? Guarda direito</h4>
+<p>Pote retangular empilhável parece detalhe até o dia em que a geladeira vira um quebra-cabeça. Com tudo vedado e visível, a sobra vira almoço do dia seguinte em vez de culpa esquecida na prateleira do fundo.</p>
+<p class="ficha"><b>Ficha:</b> kit com 12 potes herméticos Electrolux, empilháveis<br><b>Confira antes:</b> medidas da geladeira e do armário.</p>
+<a class="link" href="https://www.mercadolivre.com.br/social/luisfelipemoritz/lists/4e54d525-2aae-4268-adb2-7e6735006086" rel="nofollow sponsored noopener" target="_blank">Ver na minha lista →</a>
+</div>
+</article>
+</section>
+
+<section class="secao" id="organizacao">
+<div class="secao-cab"><span class="num">03</span><h3>Organização sem neura</h3><span>cada objeto precisa<br>merecer o espaço</span></div>
+
+<article class="item">
+<img src="img/armario.jpg" alt="Organizadores aramados aproveitando o vão do armário">
+<div>
+<p class="kicker">Vão perdido</p>
+<h4>O armário tinha um andar escondido</h4>
+<p>Todo armário tem aquele vão alto onde a pilha de roupa desaba. Organizador aramado cria um andar novo sem marcenaria e deixa tudo visível. É o tipo de solução que eu gosto: barata, reversível e resolve na hora.</p>
+<p class="ficha"><b>Ficha:</b> kit com 5 organizadores aramados Metaltru<br><b>Confira antes:</b> altura e profundidade do vão.</p>
+<a class="link" href="https://www.mercadolivre.com.br/social/luisfelipemoritz/lists/79c6f476-9279-4e7a-982b-babc8d512d76" rel="nofollow sponsored noopener" target="_blank">Ver na minha lista →</a>
+</div>
+</article>
+</section>
+
+<section class="secao" id="porta">
+<div class="secao-cab"><span class="num">04</span><h3>Porta, obra e bastidores</h3><span>a parte tech que<br>ninguém vê na foto</span></div>
+
+<article class="item">
+<img src="img/fechadura.jpg" alt="Fechadura digital preta instalada na porta do apartamento">
+<div>
+<p class="kicker">Segurança simples</p>
+<h4>Fechadura de senha, sem aplicativo</h4>
+<p>Nem tudo precisa de Wi-Fi. Para a porta, eu prefiro o simples que funciona: senha para mim, senha temporária para visita e nenhuma dependência de celular ou nuvem. Tecnologia boa também é saber onde parar.</p>
+<p class="ficha"><b>Ficha:</b> fechadura de sobrepor Intelbras FR 101 V, até 105 senhas<br><b>Confira antes:</b> sem Wi-Fi e sem aplicativo; espessura da porta entre 2,5 e 7 cm.</p>
+<a class="link" href="https://www.mercadolivre.com.br/social/luisfelipemoritz/lists/19b57c52-e982-44b0-a4bb-e2e7f6c75263" rel="nofollow sponsored noopener" target="_blank">Ver na minha lista →</a>
+</div>
+</article>
+
+<article class="item">
+<img src="img/bosch.jpg" alt="Parafusadeira Bosch sobre a bancada durante a montagem de um móvel">
+<div>
+<p class="kicker">Primeira ferramenta</p>
+<h4>A parafusadeira que eu compraria primeiro</h4>
+<p>Apartamento novo é uma lista infinita de parafuso: móvel para montar, quadro para pendurar, prateleira para nivelar. Uma parafusadeira leve, com bateria e maleta, resolve 90% disso sem chamar ninguém.</p>
+<p class="ficha"><b>Ficha:</b> Bosch GSR 120-LI, bateria 12 V, maleta e carregador<br><b>Confira antes:</b> sem função impacto — não é para concreto.</p>
+<a class="link" href="https://www.mercadolivre.com.br/social/luisfelipemoritz/lists/dbce99ae-378c-4c19-8027-1a574e4ece04" rel="nofollow sponsored noopener" target="_blank">Ver na minha lista →</a>
+</div>
+</article>
+</section>
+
+<p class="citacao" id="criterio">“Confiança não vem de postar muito.<br>Vem de indicar com critério.”</p>
+
+<section class="manchete" style="padding-top:0">
+<h2>Meu critério, <em>sem enrolação</em></h2>
+<div class="texto">
+<p>Marca que eu reconheço. Loja oficial ou vendedor muito bem avaliado. Estoque saudável. E uma limitação que eu consiga explicar em uma frase, como fiz em cada item acima.</p>
+<p>Se um produto só parece bom na foto e ninguém sabe quem vende, eu passo. Prefiro indicar menos coisa e manter a confiança de quem salva minhas ideias para a própria casa.</p>
+</div>
+</section>
+
+<footer>
+<div><strong>Casa Verde Tech</strong><br>Uma curadoria pessoal, atualizada aos poucos.</div>
+<div>Publicidade: links de afiliado podem gerar comissão.<br>Dezembro de 2026 · Curitiba</div>
+</footer>
+</div>
+</body>
+</html>
